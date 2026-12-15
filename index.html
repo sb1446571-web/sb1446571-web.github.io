@@ -1,9 +1,98 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="refresh" content="0; url=/language-of-love-3d/?v=13">
-<title>LANGUAGE OF LOVE</title></head>
-<body style="margin:0;background:#05010a;color:#fff;font-family:system-ui;display:flex;align-items:center;justify-content:center;height:100vh">
-<p>Opening <a style="color:#ff8ac2" href="/language-of-love-3d/?v=13">LANGUAGE OF LOVE</a> …</p>
-<script>location.replace('/language-of-love-3d/?v=13');</script>
-</body></html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Suraj Biswas — Creative Animations</title>
+  <meta name="description" content="Music-based 3D animations and creative visuals by Suraj Biswas.">
+  <style>
+    :root{--bg:#0a060a;--card:#161016;--card2:#1d141d;--text:#ffeef5;--muted:#d8b8c8;--pink:#ff7eb6;--line:rgba(255,126,182,.2)}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:radial-gradient(1000px 500px at 20% -10%,#3a1230 0%,transparent 60%),var(--bg);color:var(--text);min-height:100vh}
+    header{padding:28px 18px 10px;max-width:1100px;margin:0 auto}
+    .brand{font-size:13px;letter-spacing:.28em;color:#ffbfd9;text-transform:uppercase}
+    h1{margin:10px 0 8px;font-size:clamp(28px,5vw,48px);line-height:1.1}
+    .sub{color:var(--muted);max-width:720px;line-height:1.7}
+    .bar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:18px}
+    .search{flex:1;min-width:220px;background:#120c12;border:1px solid var(--line);color:var(--text);padding:12px 14px;border-radius:12px;font-size:15px;outline:none}
+    .search:focus{border-color:#ff9fca}
+    .count{color:var(--muted);font-size:14px}
+    main{max-width:1100px;margin:0 auto;padding:14px 18px 40px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:18px}
+    .card{display:block;text-decoration:none;color:inherit;background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:16px;overflow:hidden;transition:transform .18s ease, box-shadow .18s ease, border-color .18s ease}
+    .card:hover{transform:translateY(-3px);box-shadow:0 10px 30px rgba(0,0,0,.35);border-color:rgba(255,126,182,.45)}
+    .thumb{aspect-ratio:16/9;background:#0e090e;position:relative;overflow:hidden}
+    .thumb img{width:100%;height:100%;object-fit:cover;display:block}
+    .badge{position:absolute;left:10px;top:10px;background:rgba(0,0,0,.55);border:1px solid rgba(255,255,255,.12);color:#fff;padding:4px 8px;border-radius:999px;font-size:11px;backdrop-filter:blur(6px)}
+    .dur{position:absolute;right:10px;bottom:10px;background:rgba(0,0,0,.7);color:#fff;padding:4px 8px;border-radius:8px;font-size:12px}
+    .meta{padding:14px 14px 16px}
+    .title{font-size:18px;font-weight:700;line-height:1.35;margin:0 0 6px}
+    .subtitle{color:var(--muted);font-size:14px;line-height:1.6}
+    .play{margin-top:12px;display:inline-flex;align-items:center;gap:8px;color:#ffd7ea;font-size:14px}
+    .play span{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:rgba(255,126,182,.18);border:1px solid rgba(255,126,182,.35)}
+    .empty{display:none;padding:40px 10px;color:var(--muted);text-align:center;border:1px dashed var(--line);border-radius:14px}
+    footer{max-width:1100px;margin:0 auto;padding:0 18px 30px;color:#b99aaa;font-size:13px}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">Suraj Biswas</div>
+    <h1>Creative Animations</h1>
+    <p class="sub">এখানে মিউজিক-ভিত্তিক 3D অ্যানিমেশন/ভিজ্যুয়াল থাকবে। নিচের লিস্ট থেকে যেকোনোটা সিলেক্ট করে দেখুন।</p>
+    <div class="bar">
+      <input id="q" class="search" type="search" placeholder="Search animation / song..." aria-label="Search">
+      <div class="count" id="count"></div>
+    </div>
+  </header>
+  <main>
+    <div class="grid" id="grid"></div>
+    <div class="empty" id="empty">কোনো ফলাফল পাওয়া যায়নি।</div>
+  </main>
+  <footer>Free hosting on GitHub Pages • New animations will appear here.</footer>
+
+  <script>
+    const grid = document.getElementById('grid');
+    const q = document.getElementById('q');
+    const count = document.getElementById('count');
+    const empty = document.getElementById('empty');
+    let items = [];
+
+    function card(item) {
+      const a = document.createElement('a');
+      a.className = 'card';
+      a.href = item.url;
+      a.innerHTML = `
+        <div class="thumb">
+          <img src="${item.thumb}" alt="${item.title}" loading="lazy">
+          <div class="badge">${item.type || 'Animation'}</div>
+          <div class="dur">${item.duration || ''}</div>
+        </div>
+        <div class="meta">
+          <div class="title">${item.title}</div>
+          <div class="subtitle">${item.subtitle || ''}</div>
+          <div class="play"><span>▶</span> Open</div>
+        </div>`;
+      return a;
+    }
+
+    function render() {
+      const term = q.value.trim().toLowerCase();
+      const filtered = items.filter(it => {
+        const hay = `${it.title} ${it.subtitle} ${it.type}`.toLowerCase();
+        return !term || hay.includes(term);
+      });
+      grid.innerHTML = '';
+      filtered.forEach(it => grid.appendChild(card(it)));
+      count.textContent = filtered.length + ' item' + (filtered.length === 1 ? '' : 's');
+      empty.style.display = filtered.length ? 'none' : 'block';
+    }
+
+    fetch('items.json', {cache: 'no-store'})
+      .then(r => r.json())
+      .then(data => { items = Array.isArray(data) ? data : []; render(); })
+      .catch(() => { items = []; render(); });
+
+    q.addEventListener('input', render);
+  </script>
+</body>
+</html>
