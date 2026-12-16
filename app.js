@@ -30,8 +30,8 @@ async function init(){
       const href = `./projects/${encodeURIComponent(p.name)}/${p.hasIndex ? 'index.html' : ''}`;
       const cover = p.cover
         ? `<img class="cover-img" src="./projects/${encodeURIComponent(p.name)}/${encodeURIComponent(p.cover)}" alt="${esc(title)} cover preview" loading="lazy" />`
-        : `<span class="cover-num">${n}</span>`;
-      return `<a class="card" href="${href}"><div class="cover">${cover}<span class="cover-tag">${n} · ${esc(title)}</span></div><div class="meta"><h2><span class="num-inline">${n}</span> ${esc(title)}</h2><p class="slug">${esc(p.name)}</p><p>${p.fileCount} file(s) · ${p.htmlCount} HTML</p><div class="tags"><span class="tag">${p.hasIndex?'index.html':'folder'}</span><span class="tag">GitHub Pages</span><span class="tag">zip / any file</span></div></div></a>`;
+        : `<span class="cover-num">✦</span>`;
+      return `<a class="card" href="${href}"><div class="cover">${cover}<span class="cover-tag">${esc(title)}</span></div><div class="meta"><h2><span class="num-inline">${n}</span> ${esc(title)}</h2><p class="slug">${esc(p.name)}</p><p>${p.fileCount} file(s) · ${p.htmlCount} HTML</p><div class="tags"><span class="tag">${p.hasIndex?'index.html':'folder'}</span><span class="tag">GitHub Pages</span><span class="tag">zip / any file</span></div></div></a>`;
     }).join('');
   }
 
