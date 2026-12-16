@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-16T12:10:02.173Z",
+  "generatedAt": "2026-12-16T12:10:16.274Z",
   "projects": [
     {
       "name": "test-project",
       "hasIndex": true,
-      "fileCount": 1,
+      "fileCount": 2,
       "htmlCount": 1
     }
   ]
