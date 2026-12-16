@@ -6,7 +6,6 @@
     <title>The language of love</title>
   <style>
     #viewer-help{position:fixed;left:14px;bottom:14px;z-index:9;max-width:330px;padding:10px 12px;border-radius:12px;background:rgba(8,8,12,.72);color:#f7eefc;font:12px/1.5 system-ui,sans-serif;backdrop-filter:blur(8px);pointer-events:none}
-    #viewer-sound{position:fixed;right:14px;bottom:14px;z-index:9;padding:9px 13px;border-radius:999px;border:1px solid rgba(255,255,255,.25);background:rgba(8,8,12,.72);color:#f7eefc;font:12px system-ui,sans-serif;cursor:pointer}
   </style>
     <script type="module" crossorigin src="./assets/index-Cpoydu35.js"></script>
     <link rel="stylesheet" crossorigin href="./assets/index-GkhyhxZS.css">
@@ -33,13 +32,6 @@
     <div style="margin-top:4px;opacity:.75">Zoom in to read every character and check every language.</div>
     <div style="margin-top:6px;color:#ffd9e8">This is for you, my love.</div>
   </div>
-  <audio id="viewer-audio" loop preload="none" src="./audio.mp3"></audio>
-  <button id="viewer-sound" type="button">Sound: off</button>
-  <script>
-    const va = document.getElementById('viewer-audio');
-    const vb = document.getElementById('viewer-sound');
-    vb.onclick = () => { if (va.paused) { va.play().then(() => { vb.textContent = 'Sound: on'; }).catch(() => {}); } else { va.pause(); vb.textContent = 'Sound: off'; } };
-  </script>
 <div id="dedication" aria-hidden="true">
   <div>
     <div class="msg">This is for you, my love.</div>
