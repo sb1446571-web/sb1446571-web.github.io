@@ -42,8 +42,8 @@ ORD.forEach(function(k,n){var a,b;if(n<SLOW){a=T0+n*(TS-T0)/SLOW;b=a+(TS-T0)/SLO
 function revealT(k){return LS[k]+R()*Math.max(.7,Math.min(1.8,(LE[k]-LS[k])*2.2));}
 var LANDT=[];
 // ---- three.js scene
-var renderer=new THREE.WebGLRenderer({canvas:document.getElementById('gl'),antialias:true,preserveDrawingBuffer:true});
-renderer.setPixelRatio(Math.min(2,devicePixelRatio));renderer.setSize(VW,VH);renderer.setClearColor(0x060509,1);
+var renderer=new THREE.WebGLRenderer({canvas:document.getElementById('gl'),antialias:true,powerPreference:'high-performance'});
+renderer.setPixelRatio(Math.min(1.75,(window.devicePixelRatio||1)));renderer.setSize(VW,VH);renderer.setClearColor(0x060509,1);
 var scene=new THREE.Scene();var cam=new THREE.PerspectiveCamera(30,VW/VH,.005,80);
 var globe=new THREE.Group();scene.add(globe);
 globe.add(new THREE.Mesh(new THREE.SphereGeometry(.985,128,96),new THREE.MeshBasicMaterial({color:0x0b0710})));

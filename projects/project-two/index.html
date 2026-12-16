@@ -17,7 +17,6 @@
   #hud b { font-size: 22px; letter-spacing: -.3px; } #hud b span { color: #ff8fb8; }
   #stages { margin-top: 8px; display: flex; gap: 14px; font: 12px ui-monospace, Consolas, monospace; color: #555a6b; }
   #stages i { font-style: normal; } #stages i.on { color: #fff; } #stages i.done { color: #8bd99a; }
-  #hint { position: fixed; bottom: 16px; width: 100%; text-align: center; color: #5d6070; font: 12px ui-monospace, Consolas, monospace; pointer-events: none; }
   #replay-bar{position:fixed;left:50%;transform:translateX(-50%);bottom:40px;width:min(320px,60vw);height:4px;border-radius:9px;background:rgba(255,255,255,.14);overflow:hidden;z-index:8}
   #replay-fill{display:block;height:100%;width:0;background:linear-gradient(90deg,#8bff9e,#ff8fc0);transition:width .1s linear}
 </style>
@@ -45,7 +44,6 @@
 <canvas id="gl"></canvas>
 <div id="hud"><b><span style="color:#8bff9e">Code</span> <span>Sakura</span></b>
   <div id="stages"><i>Skeleton</i><i>Wood</i><i>Blossoms</i><i>Petals</i></div></div>
-<div id="hint">drag to rotate · scroll to zoom · R replay · Space pause · auto-replay every 18s</div>
 <div id="replay-bar"><span id="replay-fill"></span></div>
 <script type="module">
 import * as THREE from 'three';
@@ -67,8 +65,8 @@ const V = (x, y, z) => new THREE.Vector3(x, y, z);
 let W = innerWidth, H = innerHeight;
 const UPX = { value: (window.devicePixelRatio || 1) * H };   // used to size the blossom sprites
 const canvas = document.getElementById('gl');
-const renderer = new THREE.WebGLRenderer({ canvas, antialias: true });
-renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2)); renderer.setSize(W, H);
+const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, powerPreference: 'high-performance' });
+renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 1.75)); renderer.setSize(W, H);
 renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.0;
 const scene = new THREE.Scene(); scene.background = new THREE.Color(0x000000);
 scene.fog = new THREE.Fog(0x000000, 18, 40);
@@ -292,10 +290,11 @@ function frame(now) {
 requestAnimationFrame(frame);
 window.seek = s => { t = s; };   // jump to a moment, e.g. seek(12)
 </script>
-<div class="pg-hint" style="position:fixed;left:14px;bottom:14px;z-index:9;max-width:330px;padding:10px 12px;border-radius:12px;background:rgba(8,8,12,.7);color:#f7eefc;font:12px/1.5 system-ui,sans-serif;pointer-events:none">
-  <div style="font-weight:700;letter-spacing:.08em;margin-bottom:4px">CONTROLS</div>
-  <div>Drag to rotate · Scroll to zoom · Right-drag to pan · R replay · Space pause.</div>
-    <div style="margin-top:6px;color:#ffd9e8">This is for you, my love.</div>
+<div class="pg-hint" id="controls-panel" style="position:fixed;left:14px;bottom:14px;z-index:9;max-width:340px;padding:12px 14px;border-radius:12px;background:rgba(8,8,12,.74);color:#f7eefc;font:12px/1.55 system-ui,sans-serif;backdrop-filter:blur(8px);pointer-events:none">
+  <div style="font-weight:700;letter-spacing:.08em;margin-bottom:6px;font-size:11px;color:#ffd9e8">CONTROLS</div>
+  <div>Drag to rotate · Scroll / pinch to zoom · Right-drag to pan</div>
+  <div style="margin-top:4px;opacity:.82">Space: pause / resume · R: restart growth</div>
+  <div style="margin-top:6px;opacity:.75">Auto-replay every 18 seconds.</div>
 </div>
 
 <div id="dedication" aria-hidden="true">
@@ -304,15 +303,20 @@ window.seek = s => { t = s; };   // jump to a moment, e.g. seek(12)
     <div class="sub">WITH RESPECT &amp; ADMIRATION</div>
   </div>
 </div>
-<div id="pg-nav" data-current="project-two" style="position:fixed;top:12px;left:12px;z-index:10000;display:flex;gap:6px;align-items:center;flex-wrap:wrap;max-width:calc(100vw - 24px);font:12px/1.3 system-ui,-apple-system,Segoe UI,sans-serif">
-  <a href="../../" title="Back to all projects (Esc)" style="display:inline-flex;align-items:center;padding:7px 11px;border-radius:9px;background:rgba(8,8,12,.76);border:1px solid rgba(255,255,255,.22);color:#fff;text-decoration:none;backdrop-filter:blur(8px)">← Back to Projects</a>
-  <a href="https://www.instagram.com/ryojin_shadow_suras/" target="_blank" rel="noopener" title="By Suraj Biswas" style="display:inline-flex;align-items:center;padding:7px 11px;border-radius:9px;background:rgba(8,8,12,.76);border:1px solid rgba(255,255,255,.22);color:#e9d5ff;text-decoration:none;backdrop-filter:blur(8px)">Suraj Biswas · @ryojin_shadow_suras</a>
-  <button id="pg-prev" type="button" title="Previous project (Left arrow)" style="padding:7px 10px;border-radius:9px;background:rgba(8,8,12,.76);border:1px solid rgba(255,255,255,.22);color:#fff;cursor:pointer;backdrop-filter:blur(8px)">◀</button>
-  <select id="pg-jump" title="Jump to a project" style="padding:7px 9px;border-radius:9px;background:rgba(8,8,12,.86);border:1px solid rgba(255,255,255,.22);color:#fff;cursor:pointer;max-width:220px"></select>
-  <button id="pg-next" type="button" title="Next project (Right arrow)" style="padding:7px 10px;border-radius:9px;background:rgba(8,8,12,.76);border:1px solid rgba(255,255,255,.22);color:#fff;cursor:pointer;backdrop-filter:blur(8px)">▶</button>
-  <button id="pg-full" type="button" title="Toggle fullscreen (F)" style="padding:7px 10px;border-radius:9px;background:rgba(8,8,12,.76);border:1px solid rgba(255,255,255,.22);color:#fff;cursor:pointer;backdrop-filter:blur(8px)">⛶ Full</button>
-  <button id="pg-help" type="button" title="Show / hide controls" style="padding:7px 10px;border-radius:9px;background:rgba(8,8,12,.76);border:1px solid rgba(255,255,255,.22);color:#fff;cursor:pointer;backdrop-filter:blur(8px)">? Help</button>
-  <button id="pg-copy" type="button" title="Copy link to this project (C)" style="padding:7px 10px;border-radius:9px;background:rgba(8,8,12,.76);border:1px solid rgba(255,255,255,.22);color:#fff;cursor:pointer;backdrop-filter:blur(8px)">⧉ Copy link</button>
+<div id="pg-nav" data-current="project-two" style="position:fixed;top:12px;left:12px;right:12px;z-index:10000;display:flex;gap:8px;align-items:flex-start;justify-content:space-between;flex-wrap:wrap;font:12px/1.3 system-ui,-apple-system,Segoe UI,sans-serif;pointer-events:none">
+  <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;pointer-events:auto">
+    <a href="../../" title="Back to all projects (Esc)" style="display:inline-flex;align-items:center;padding:7px 11px;border-radius:9px;background:rgba(8,8,12,.76);border:1px solid rgba(255,255,255,.22);color:#fff;text-decoration:none;backdrop-filter:blur(8px)">← Back to Projects</a>
+    <span style="width:1px;height:22px;background:rgba(255,255,255,.18);margin:0 2px"></span>
+    <button id="pg-prev" type="button" title="Previous project (Left arrow)" style="padding:7px 10px;border-radius:9px;background:rgba(8,8,12,.76);border:1px solid rgba(255,255,255,.22);color:#fff;cursor:pointer;backdrop-filter:blur(8px)">◀</button>
+    <select id="pg-jump" title="Jump to a project" style="padding:7px 9px;border-radius:9px;background:rgba(8,8,12,.86);border:1px solid rgba(255,255,255,.22);color:#fff;cursor:pointer;max-width:220px"></select>
+    <button id="pg-next" type="button" title="Next project (Right arrow)" style="padding:7px 10px;border-radius:9px;background:rgba(8,8,12,.76);border:1px solid rgba(255,255,255,.22);color:#fff;cursor:pointer;backdrop-filter:blur(8px)">▶</button>
+  </div>
+  <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;pointer-events:auto;margin-left:auto">
+    <button id="pg-full" type="button" title="Toggle fullscreen (F)" style="padding:7px 10px;border-radius:9px;background:rgba(8,8,12,.76);border:1px solid rgba(255,255,255,.22);color:#fff;cursor:pointer;backdrop-filter:blur(8px)">⛶ Full</button>
+    <button id="pg-help" type="button" title="Show / hide controls (H)" style="padding:7px 10px;border-radius:9px;background:rgba(8,8,12,.76);border:1px solid rgba(255,255,255,.22);color:#fff;cursor:pointer;backdrop-filter:blur(8px)">? Help</button>
+    <button id="pg-copy" type="button" title="Copy link to this project (C)" style="padding:7px 10px;border-radius:9px;background:rgba(8,8,12,.76);border:1px solid rgba(255,255,255,.22);color:#fff;cursor:pointer;backdrop-filter:blur(8px)">⧉ Copy link</button>
+    <a href="https://www.instagram.com/ryojin_shadow_suras/" target="_blank" rel="noopener" title="By Suraj Biswas" style="display:inline-flex;align-items:center;padding:7px 11px;border-radius:9px;background:rgba(8,8,12,.76);border:1px solid rgba(255,255,255,.22);color:#e9d5ff;text-decoration:none;backdrop-filter:blur(8px)">Suraj Biswas · @ryojin_shadow_suras</a>
+  </div>
 </div>
 <script>
 (function () {
@@ -414,6 +418,8 @@ window.seek = s => { t = s; };   // jump to a moment, e.g. seek(12)
       document.getElementById('pg-full').click();
     } else if (e.key === 'c' || e.key === 'C') {
       document.getElementById('pg-copy').click();
+    } else if (e.key === 'h' || e.key === 'H') {
+      document.getElementById('pg-help').click();
     }
   });
 })();

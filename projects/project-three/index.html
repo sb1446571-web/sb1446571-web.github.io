@@ -21,6 +21,7 @@
     body.leaving{opacity:0;transition:opacity .32s ease}
     #pg-nav a,#pg-nav button,#pg-nav select{transition:transform .18s ease,box-shadow .18s ease,filter .18s ease}
     #pg-nav a:hover,#pg-nav button:hover{transform:translateY(-1px);box-shadow:0 5px 16px rgba(255,121,184,.35);filter:brightness(1.12)}
+    @media (max-width: 700px){ #grow-panel{right:14px;left:14px;bottom:86px;width:auto !important;max-width:none} #controls-panel{max-width:none !important;right:14px} }
   </style>
 </head>
 <body>
@@ -385,16 +386,16 @@ function frameLoop(now) {
 requestAnimationFrame(frameLoop);
 </script>
 
-<div class="pg-hint" id="grow-panel" style="position:fixed;right:14px;bottom:14px;z-index:9;width:250px;padding:10px 12px;border-radius:12px;background:rgba(8,8,12,.76);color:#f7eefc;font:12px/1.5 system-ui,sans-serif;pointer-events:none">
+<div class="pg-hint" id="grow-panel" style="position:fixed;right:14px;bottom:14px;z-index:9;width:min(250px,calc(100vw - 28px));padding:12px 14px;border-radius:12px;background:rgba(8,8,12,.76);color:#f7eefc;font:12px/1.55 system-ui,sans-serif;backdrop-filter:blur(8px);pointer-events:none">
   <div style="display:flex;justify-content:space-between;gap:8px"><span style="font-weight:700;letter-spacing:.08em">GROWTH STORY</span><span id="grow-stage">SEED</span></div>
   <div style="height:5px;margin-top:8px;border-radius:99px;background:rgba(255,255,255,.16);overflow:hidden"><div id="grow-bar" style="height:100%;width:0%;background:linear-gradient(90deg,#ffd166,#ff6b9d)"></div></div>
   <div id="grow-desc" style="margin-top:7px;opacity:.85">One small beginning.</div>
 </div>
 
-<div class="pg-hint" style="position:fixed;left:14px;bottom:14px;z-index:9;max-width:330px;padding:10px 12px;border-radius:12px;background:rgba(8,8,12,.7);color:#f7eefc;font:12px/1.5 system-ui,sans-serif;pointer-events:none">
-  <div style="font-weight:700;letter-spacing:.08em;margin-bottom:4px">360° INSPECT MODE</div>
-  <div>Drag to rotate · Scroll / pinch to zoom · Space pause · R replay growth.</div>
-    <div style="margin-top:6px;color:#ffd9e8">This is for you, my love.</div>
+<div class="pg-hint" id="controls-panel" style="position:fixed;left:14px;bottom:14px;z-index:9;max-width:330px;padding:12px 14px;border-radius:12px;background:rgba(8,8,12,.74);color:#f7eefc;font:12px/1.55 system-ui,sans-serif;backdrop-filter:blur(8px);pointer-events:none">
+  <div style="font-weight:700;letter-spacing:.08em;margin-bottom:6px;font-size:11px;color:#ffd9e8">CONTROLS</div>
+  <div>Drag to rotate · Scroll / pinch to zoom</div>
+  <div style="margin-top:4px;opacity:.82">Space: pause / resume · R: restart growth</div>
 </div>
 
 <div id="dedication" aria-hidden="true">
@@ -403,15 +404,20 @@ requestAnimationFrame(frameLoop);
     <div class="sub">WITH RESPECT &amp; ADMIRATION</div>
   </div>
 </div>
-<div id="pg-nav" data-current="project-three" style="position:fixed;top:12px;left:12px;z-index:10000;display:flex;gap:6px;align-items:center;flex-wrap:wrap;max-width:calc(100vw - 24px);font:12px/1.3 system-ui,-apple-system,Segoe UI,sans-serif">
-  <a href="../../" title="Back to all projects (Esc)" style="display:inline-flex;align-items:center;padding:7px 11px;border-radius:9px;background:rgba(8,8,12,.76);border:1px solid rgba(255,255,255,.22);color:#fff;text-decoration:none;backdrop-filter:blur(8px)">← Back to Projects</a>
-  <a href="https://www.instagram.com/ryojin_shadow_suras/" target="_blank" rel="noopener" title="By Suraj Biswas" style="display:inline-flex;align-items:center;padding:7px 11px;border-radius:9px;background:rgba(8,8,12,.76);border:1px solid rgba(255,255,255,.22);color:#e9d5ff;text-decoration:none;backdrop-filter:blur(8px)">Suraj Biswas · @ryojin_shadow_suras</a>
-  <button id="pg-prev" type="button" title="Previous project (Left arrow)" style="padding:7px 10px;border-radius:9px;background:rgba(8,8,12,.76);border:1px solid rgba(255,255,255,.22);color:#fff;cursor:pointer;backdrop-filter:blur(8px)">◀</button>
-  <select id="pg-jump" title="Jump to a project" style="padding:7px 9px;border-radius:9px;background:rgba(8,8,12,.86);border:1px solid rgba(255,255,255,.22);color:#fff;cursor:pointer;max-width:220px"></select>
-  <button id="pg-next" type="button" title="Next project (Right arrow)" style="padding:7px 10px;border-radius:9px;background:rgba(8,8,12,.76);border:1px solid rgba(255,255,255,.22);color:#fff;cursor:pointer;backdrop-filter:blur(8px)">▶</button>
-  <button id="pg-full" type="button" title="Toggle fullscreen (F)" style="padding:7px 10px;border-radius:9px;background:rgba(8,8,12,.76);border:1px solid rgba(255,255,255,.22);color:#fff;cursor:pointer;backdrop-filter:blur(8px)">⛶ Full</button>
-  <button id="pg-help" type="button" title="Show / hide controls" style="padding:7px 10px;border-radius:9px;background:rgba(8,8,12,.76);border:1px solid rgba(255,255,255,.22);color:#fff;cursor:pointer;backdrop-filter:blur(8px)">? Help</button>
-  <button id="pg-copy" type="button" title="Copy link to this project (C)" style="padding:7px 10px;border-radius:9px;background:rgba(8,8,12,.76);border:1px solid rgba(255,255,255,.22);color:#fff;cursor:pointer;backdrop-filter:blur(8px)">⧉ Copy link</button>
+<div id="pg-nav" data-current="project-three" style="position:fixed;top:12px;left:12px;right:12px;z-index:10000;display:flex;gap:8px;align-items:flex-start;justify-content:space-between;flex-wrap:wrap;font:12px/1.3 system-ui,-apple-system,Segoe UI,sans-serif;pointer-events:none">
+  <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;pointer-events:auto">
+    <a href="../../" title="Back to all projects (Esc)" style="display:inline-flex;align-items:center;padding:7px 11px;border-radius:9px;background:rgba(8,8,12,.76);border:1px solid rgba(255,255,255,.22);color:#fff;text-decoration:none;backdrop-filter:blur(8px)">← Back to Projects</a>
+    <span style="width:1px;height:22px;background:rgba(255,255,255,.18);margin:0 2px"></span>
+    <button id="pg-prev" type="button" title="Previous project (Left arrow)" style="padding:7px 10px;border-radius:9px;background:rgba(8,8,12,.76);border:1px solid rgba(255,255,255,.22);color:#fff;cursor:pointer;backdrop-filter:blur(8px)">◀</button>
+    <select id="pg-jump" title="Jump to a project" style="padding:7px 9px;border-radius:9px;background:rgba(8,8,12,.86);border:1px solid rgba(255,255,255,.22);color:#fff;cursor:pointer;max-width:220px"></select>
+    <button id="pg-next" type="button" title="Next project (Right arrow)" style="padding:7px 10px;border-radius:9px;background:rgba(8,8,12,.76);border:1px solid rgba(255,255,255,.22);color:#fff;cursor:pointer;backdrop-filter:blur(8px)">▶</button>
+  </div>
+  <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;pointer-events:auto;margin-left:auto">
+    <button id="pg-full" type="button" title="Toggle fullscreen (F)" style="padding:7px 10px;border-radius:9px;background:rgba(8,8,12,.76);border:1px solid rgba(255,255,255,.22);color:#fff;cursor:pointer;backdrop-filter:blur(8px)">⛶ Full</button>
+    <button id="pg-help" type="button" title="Show / hide controls (H)" style="padding:7px 10px;border-radius:9px;background:rgba(8,8,12,.76);border:1px solid rgba(255,255,255,.22);color:#fff;cursor:pointer;backdrop-filter:blur(8px)">? Help</button>
+    <button id="pg-copy" type="button" title="Copy link to this project (C)" style="padding:7px 10px;border-radius:9px;background:rgba(8,8,12,.76);border:1px solid rgba(255,255,255,.22);color:#fff;cursor:pointer;backdrop-filter:blur(8px)">⧉ Copy link</button>
+    <a href="https://www.instagram.com/ryojin_shadow_suras/" target="_blank" rel="noopener" title="By Suraj Biswas" style="display:inline-flex;align-items:center;padding:7px 11px;border-radius:9px;background:rgba(8,8,12,.76);border:1px solid rgba(255,255,255,.22);color:#e9d5ff;text-decoration:none;backdrop-filter:blur(8px)">Suraj Biswas · @ryojin_shadow_suras</a>
+  </div>
 </div>
 <script>
 (function () {
@@ -513,6 +519,8 @@ requestAnimationFrame(frameLoop);
       document.getElementById('pg-full').click();
     } else if (e.key === 'c' || e.key === 'C') {
       document.getElementById('pg-copy').click();
+    } else if (e.key === 'h' || e.key === 'H') {
+      document.getElementById('pg-help').click();
     }
   });
 })();
