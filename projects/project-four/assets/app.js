@@ -2,13 +2,12 @@
 // ep57 "I love you" globe. Every phrase: Wiktionary (research/LANGUAGES.md). Countries: Natural Earth 1:10m, India point of view.
 // Everything on screen is a pure function of t (draw(t)); counters show the real number of words placed.
 (async function(){
-await Promise.all([
-  fetch('./languages.json').then(function (r) { return r.json(); }).then(function (d) {
-    window.LANGS = d.LANGS; window.C2L = d.C2L; window.REG = d.REG;
-  }),
-  document.fonts.load('italic 64px IowanQ'),
-  document.fonts.ready
-]);
+await fetch('./languages.json').then(function (r) { return r.json(); }).then(function (d) {
+  window.LANGS = d.LANGS; window.C2L = d.C2L; window.REG = d.REG;
+}).catch(function (e) { console.error('languages.json load failed', e); });
+document.fonts.load('italic 64px IowanQ').catch(function () {});
+await document.fonts.ready;
+if (typeof window.LANGS === 'undefined') { console.error('LANGS missing: languages.json did not load'); throw new Error('LANGS missing'); }
 var DUR=25, FL=1.15, VW=innerWidth, VH=innerHeight;
 function rnd(a){return function(){a|=0;a=a+0x6D2B79F5|0;var t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296;}}
 var R=rnd(7);
