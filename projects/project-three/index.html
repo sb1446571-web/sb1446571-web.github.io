@@ -8,6 +8,13 @@
   html,body{margin:0;height:100%;background:#000;overflow:hidden}
   canvas{position:fixed;inset:0;width:100%;height:100%;display:block}
 </style>
+  <style>
+    @keyframes dedicationIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+    @keyframes dedicationOut{0%,62%{opacity:1}100%{opacity:0;visibility:hidden}}
+    #dedication{position:fixed;inset:0;z-index:9998;display:grid;place-items:center;text-align:center;color:#fff;font-family:system-ui,-apple-system,Segoe UI,sans-serif;background:radial-gradient(circle at 50% 45%,rgba(72,16,54,.9),rgba(0,0,0,.96) 70%);pointer-events:none;animation:dedicationOut 5.5s ease forwards}
+    #dedication .msg{font-size:clamp(22px,4.5vw,40px);font-weight:700;letter-spacing:.01em;animation:dedicationIn 1.1s ease both}
+    #dedication .sub{margin-top:12px;font-size:11px;letter-spacing:.3em;color:#ffb7d8}
+  </style>
 </head>
 <body>
 <canvas id="gl"></canvas>
@@ -375,8 +382,15 @@ requestAnimationFrame(frameLoop);
 <div class="pg-hint" style="position:fixed;left:14px;bottom:14px;z-index:9;max-width:330px;padding:10px 12px;border-radius:12px;background:rgba(8,8,12,.7);color:#f7eefc;font:12px/1.5 system-ui,sans-serif;pointer-events:none">
   <div style="font-weight:700;letter-spacing:.08em;margin-bottom:4px">360° INSPECT MODE</div>
   <div>Drag to rotate · Scroll / pinch to zoom · Space pause · R replay growth.</div>
+    <div style="margin-top:6px;color:#ffd9e8">This is for you, Ma'am.</div>
 </div>
 
+<div id="dedication" aria-hidden="true">
+  <div>
+    <div class="msg">This is for you, Ma'am.</div>
+    <div class="sub">WITH RESPECT &amp; ADMIRATION</div>
+  </div>
+</div>
 <div id="pg-nav" data-current="project-three" style="position:fixed;top:12px;left:12px;z-index:10000;display:flex;gap:6px;align-items:center;flex-wrap:wrap;max-width:calc(100vw - 24px);font:12px/1.3 system-ui,-apple-system,Segoe UI,sans-serif">
   <a href="../../" title="Back to all projects (Esc)" style="display:inline-flex;align-items:center;padding:7px 11px;border-radius:9px;background:rgba(8,8,12,.76);border:1px solid rgba(255,255,255,.22);color:#fff;text-decoration:none;backdrop-filter:blur(8px)">← Back to Projects</a>
   <a href="https://www.instagram.com/ryojin_shadow_suras/" target="_blank" rel="noopener" title="By Suraj Biswas" style="display:inline-flex;align-items:center;padding:7px 11px;border-radius:9px;background:rgba(8,8,12,.76);border:1px solid rgba(255,255,255,.22);color:#e9d5ff;text-decoration:none;backdrop-filter:blur(8px)">Suraj Biswas · @ryojin_shadow_suras</a>
