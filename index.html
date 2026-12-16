@@ -17,6 +17,7 @@
     <div class="head-actions">
       <a id="backLink" class="ghost" href="#" style="display:none">← Back to project</a>
       <a class="ghost" href="https://github.com/sb1446571-web/sb1446571-web.github.io" target="_blank" rel="noopener">GitHub repo</a>
+      <a id="fbLink" class="ghost" href="#">✉ Feedback</a>
     </div>
   </header>
 
@@ -30,6 +31,20 @@
   </main>
 
   <footer><div class="dedication-line">This is for you, my love.</div>Created by <strong>Suraj Biswas</strong> · Instagram: <a href="https://www.instagram.com/ryojin_shadow_suras/" target="_blank" rel="noopener">@ryojin_shadow_suras</a> · Hosted free with GitHub Pages · Repo: sb1446571-web/sb1446571-web.github.io</footer>
-  <script src="./app.js"></script>
+<div id="fbModal" style="display:none">
+  <div class="fb-box">
+    <h3>Feedback</h3>
+    <p class="fb-sub">Tell me what you think. Your message will be sent as a new GitHub issue.</p>
+    <label class="fb-label" for="fbName">Name (optional)</label>
+    <input id="fbName" type="text" class="fb-input" placeholder="Your name" />
+    <label class="fb-label" for="fbMsg">Message</label>
+    <textarea id="fbMsg" class="fb-input" rows="4" placeholder="Write your feedback..."></textarea>
+    <div class="fb-actions">
+      <button id="fbCancel" type="button" class="ghost">Cancel</button>
+      <button id="fbSend" type="button" class="ghost">Send</button>
+    </div>
+  </div>
+</div>
+<script src="./app.js"></script>
 </body>
 </html>

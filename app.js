@@ -49,4 +49,23 @@ async function init(){
     }
   } catch(e){}
 }
+// Feedback form: opens a modal; sending opens a GitHub issue with the message prefilled.
+const fbLink = $('fbLink');
+const fbModal = $('fbModal');
+function openFeedback(){ if (!fbModal) return; fbModal.style.display = 'flex'; const m = $('fbMsg'); if (m) { m.value = ''; m.focus(); } }
+function closeFeedback(){ if (!fbModal) return; fbModal.style.display = 'none'; }
+if (fbLink) fbLink.addEventListener('click', e => { e.preventDefault(); openFeedback(); });
+if ($('fbCancel')) $('fbCancel').addEventListener('click', closeFeedback);
+if ($('fbSend')) $('fbSend').addEventListener('click', () => {
+  const msg = String($('fbMsg').value || '').trim();
+  if (!msg) { alert('Please write a message first.'); return; }
+  const name = String($('fbName').value || '').trim();
+  const title = name ? 'Feedback: ' + name : 'Feedback';
+  const body = (name ? name + ' — ' : '') + msg;
+  const url = 'https://github.com/sb1446571-web/sb1446571-web.github.io/issues/new?title=' + encodeURIComponent(title) + '&body=' + encodeURIComponent(body);
+  window.open(url, '_blank');
+  closeFeedback();
+});
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeFeedback(); });
+
 init();
