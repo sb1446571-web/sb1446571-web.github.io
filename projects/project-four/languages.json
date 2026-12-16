@@ -1,0 +1,2079 @@
+{
+ "LANGS": {
+  "Adangme": "I suɔ mo",
+  "Afrikaans": "Ek het jou lief",
+  "Akan": "Mo dow",
+  "Albanian": "Të dua",
+  "Alemannic German": "Ich lieb dich",
+  "Alutiiq": "Qunukamken",
+  "Amharic": "እወድሻለሁ",
+  "Arabic": "أحبك",
+  "Armenian": "ես քեզ սիրում եմ",
+  "Assamese": "মই তোমাক ভাল পাওঁ",
+  "Asturian": "Quiérote",
+  "Azerbaijani": "Səni sevirəm",
+  "Bashkir": "Мин һине яратам",
+  "Basque": "Maite zaitut",
+  "Belarusian": "Я цябе кахаю",
+  "Bengali": "আমি তোমাকে ভালোবাসি",
+  "Breton": "Me da gar",
+  "Bulgarian": "Обичам те",
+  "Burmese": "နင်ကိုငါချစ်တယ်",
+  "Buryat": "Би шамдаа дуратайб",
+  "Cantonese": "我愛你",
+  "Catalan": "T'estimo",
+  "Cebuano": "Gihigugma ko ikaw",
+  "Central Bikol": "Padaba taka",
+  "Central Kurdish": "من حەزم لێتە‌",
+  "Chechen": "Суна хьо еза",
+  "Cherokee": "ᎬᎨᏳᎯ",
+  "Chichewa": "Ndimakukonda",
+  "Chittagonian": "আঁই তুয়ানরে বেশি গোম লাগে",
+  "Chukchi": "Гымнан гыт ы’ԓгу тыԓгыркынигыт",
+  "Chuvash": "Эпӗ сана юрататӑп",
+  "Cornish": "My a'th kar",
+  "Corsican": "Ti tengu cara",
+  "Croatian / Bosnian / Montenegrin": "Ja te volim",
+  "Czech": "Miluji tě",
+  "Danish": "Jeg elsker dig",
+  "Dhivehi": "ކަލާ ދެކެ ވރަހ ލޯބިވޭ",
+  "Dolgan": "Мин энигин таптыыбын",
+  "Dungan": "Вә нэ ни",
+  "Dutch": "Ik hou van jou",
+  "Eastern Mari": "Мый тыйым йӧратем",
+  "Egyptian Arabic": "بحبك",
+  "English": "I love you",
+  "Erzya": "Мон тонь вечктян",
+  "Estonian": "Ma armastan sind",
+  "Faroese": "Eg elski teg",
+  "Finnish": "Rakastan sinua",
+  "Franco-Provençal": "Jo t'amo",
+  "French": "Je t'aime",
+  "Galician": "Ámote",
+  "Georgian": "მე შენ მიყვარხარ",
+  "German": "Ich liebe dich",
+  "Greek": "σε αγαπώ",
+  "Greenlandic": "Asavakkit",
+  "Gujarati": "હું તને પ્રેમ કરું છું",
+  "Gulf Arabic": "احبك",
+  "Haitian Creole": "Mwen renmen ou",
+  "Hakka": "𠊎愛你",
+  "Hausa": "Ina sonki",
+  "Hawaiian": "Aloha wau iāʻoe",
+  "Hebrew": "אני אוהב אותך",
+  "Hiligaynon": "Palangga ta ka",
+  "Hindi": "मैं तुमसे प्यार करता हूँ",
+  "Hokkien": "我愛汝",
+  "Hungarian": "Szeretlek",
+  "Ibaloi": "Pipiyam taka",
+  "Icelandic": "Ég elska þig",
+  "Igbo": "Ahuru m gi na anya",
+  "Inari Sami": "Mun rähistâm tuu",
+  "Indonesian": "Aku cinta kamu",
+  "Inuktitut": "ᓇᒡᓕᒋᕙᒋᑦ",
+  "Irish": "Tá grá agam duit",
+  "Italian": "Ti amo",
+  "Japanese": "愛してる",
+  "Javanese": "Aku tresna sampeyan",
+  "Kabyle": "Hamlaγk",
+  "Kalmyk": "Би чамд дуртав",
+  "Kankanaey": "Laylaydek sik-a",
+  "Kannada": "ನಾನು ನಿನ್ನನ್ನು ಪ್ರೀತಿಸುತ್ತೇನೆ",
+  "Kapampangan": "Kaluguran daka",
+  "Karachay-Balkar": "Мен сени сюеме",
+  "Karelian": "Minä armastan sindai",
+  "Karo Batak": "Keleng ateku kam",
+  "Kazakh": "Мен сені сүйемін",
+  "Khakas": "Мин сағаа хынчам",
+  "Khmer": "ខ្ញុំ​ស្រលាញ់​អ្នក",
+  "Komi-Zyrian": "Ме тэнӧ радейта",
+  "Korean": "사랑해",
+  "Koryak": "Гымнан гыччи ылӈу тыкулӈыги",
+  "Kumyk": "Мен сени сюемен",
+  "Kyrgyz": "Мен сени сүйөм",
+  "Lao": "ຂ້ອຍຮັກເຈົ້າ",
+  "Latin": "Te amo",
+  "Latvian": "Es tevi mīlu",
+  "Lezgi": "Заз вун кӏанзава",
+  "Ligurian": "Te vœyu ben",
+  "Lingala": "Nalingí yɔ̌",
+  "Lithuanian": "Aš tave myliu",
+  "Louisiana Creole": "Mo laime toi",
+  "Low German": "Ik leev di",
+  "Luo": "Aheri",
+  "Luxembourgish": "Ech hunn dech gär",
+  "Macedonian": "Те сакам",
+  "Malay": "Saya cintakan awak",
+  "Malayalam": "ഞാൻ നിന്നെ സ്നേഹിക്കുന്നു",
+  "Maltese": "Nħobbok",
+  "Mandarin": "我愛你",
+  "Mandarin (simplified)": "我爱你",
+  "Manx": "Ta graih aym ort",
+  "Marathi": "माझं तुझ्यावर प्रेम आहे",
+  "Mi'kmaq": "Kesalul",
+  "Mohawk": "Konoronhkwa",
+  "Moksha": "Мон тонь келькте",
+  "Mongolian": "Би чамд хайртай",
+  "Mooré": "Mam nonga fo",
+  "Moroccan Arabic": "كنبغيك",
+  "Māori": "Kei te aroha au i a koe",
+  "Navajo": "Ayóóʼánííníshʼní",
+  "Neapolitan": "Ti amo",
+  "Nepali": "म तिमीलाई माया गर्छु",
+  "Northern Kurdish": "Ez ji te hez dikim",
+  "Northern Sami": "Mun ráhkistan du",
+  "Norwegian Bokmål": "Jeg elsker deg",
+  "Norwegian Nynorsk": "Eg elskar deg",
+  "Occitan": "T'aimi",
+  "Odia": "ମୁଁ ତୁମକୁ ଭଲପାଏ",
+  "Ojibwe": "Gizaagi'in",
+  "Pangasinan": "Inaro taka",
+  "Papiamentu": "Mi stima bo",
+  "Pashto": "تا سره مينه کوم",
+  "Persian": "دوستت دارم",
+  "Pipil": "Nimetztasujta",
+  "Polish": "Kocham cię",
+  "Portuguese": "Te amo",
+  "Portuguese (Portugal)": "Amo-te",
+  "Punjabi (Gurmukhi)": "ਮੈਂ ਤੈਨੂੰ ਪਿਆਰ ਕਰਦਾ ਹਾਂ",
+  "Punjabi (Shahmukhi)": "میں تہانوں پیار کردا ہاں",
+  "Quechua": "Qanta munani",
+  "Romanian": "Te iubesc",
+  "Romansh": "Jau hai tai gument",
+  "Russian": "Я тебя люблю",
+  "Samoan": "ʻou te alofa iate ʻoe",
+  "Scots": "A luive ye",
+  "Scottish Gaelic": "Tha gaol agam ort",
+  "Serbian": "Ја те волим",
+  "Shona": "Ndinokuda",
+  "Shor": "Мен саға кӧленчам",
+  "Sinhala": "මම ඔයාට ආදරෙයි",
+  "Skolt Sami": "Mon rääʹǩǩstam tuu",
+  "Slovak": "Ľúbim ťa",
+  "Slovene": "Ljubim te",
+  "Somali": "Waan ku jeclahay",
+  "Sotho": "Ke a go rata",
+  "South Azerbaijani": "من سنی سئویرم",
+  "Southern Altai": "Мен сени сӱӱп јадым",
+  "Spanish": "Te amo",
+  "Sranan Tongo": "Mi lobi yu",
+  "Sundanese": "Abdi bogoh ka anjeun",
+  "Swahili": "Nakupenda",
+  "Swazi": "Ngiyakutsandza",
+  "Swedish": "Jag älskar dig",
+  "Tabasaran": "Узуз уву ккунжазуз",
+  "Tagalog": "Mahal kita",
+  "Tahitian": "Ua here vau ia oe",
+  "Tajik": "Ман туро дӯст медорам",
+  "Tamil": "நான் உன்னைக் காதலிக்கிறேன்",
+  "Tatar": "Мин сине яратам",
+  "Telugu": "నేను నిన్ను ప్రేమిస్తున్నాను",
+  "Thai": "ฉันรักคุณ",
+  "Toba Batak": "Holong do rohangku tu ho",
+  "Tok Pisin": "Mi lavim yu",
+  "Tswana": "Ke a go rata",
+  "Tumbuka": "Nkhukutemwa",
+  "Turkish": "Seni seviyorum",
+  "Turkmen": "Men seni söýýärin",
+  "Udmurt": "Мон тонэ яратӥсько",
+  "Ukrainian": "Я тебе кохаю",
+  "Urdu": "میں تم سے پیار کرتا ہوں",
+  "Uzbek": "Men seni sevaman",
+  "Venetan": "Te vojo ben",
+  "Vietnamese": "Anh yêu em",
+  "Welsh": "'Rwy'n dy garu di",
+  "West Frisian": "Ik hâld fan dy",
+  "Wu": "我愛儂",
+  "Xhosa": "Ndiyakuthanda",
+  "Yakut": "Мин эйигин таптыыбын",
+  "Yoruba": "Mo nífẹ̀ẹ́ rẹ",
+  "Yup'ik": "Kenkamken",
+  "Zulu": "Ngiyakuthanda"
+ },
+ "C2L": {
+  "AU": [
+   "English"
+  ],
+  "GB": [
+   "English"
+  ],
+  "GI": [
+   "English"
+  ],
+  "US": [
+   "English"
+  ],
+  "UM": [
+   "English"
+  ],
+  "GY": [
+   "English"
+  ],
+  "BZ": [
+   "English"
+  ],
+  "BS": [
+   "English"
+  ],
+  "TC": [
+   "English"
+  ],
+  "JM": [
+   "English"
+  ],
+  "KY": [
+   "English"
+  ],
+  "BM": [
+   "English"
+  ],
+  "VG": [
+   "English"
+  ],
+  "AI": [
+   "English"
+  ],
+  "MS": [
+   "English"
+  ],
+  "AG": [
+   "English"
+  ],
+  "KN": [
+   "English"
+  ],
+  "VC": [
+   "English"
+  ],
+  "LC": [
+   "English"
+  ],
+  "DM": [
+   "English"
+  ],
+  "GD": [
+   "English"
+  ],
+  "BB": [
+   "English"
+  ],
+  "TT": [
+   "English"
+  ],
+  "GM": [
+   "English"
+  ],
+  "SL": [
+   "English"
+  ],
+  "LR": [
+   "English"
+  ],
+  "SS": [
+   "English"
+  ],
+  "NR": [
+   "English"
+  ],
+  "KI": [
+   "English"
+  ],
+  "MH": [
+   "English"
+  ],
+  "FM": [
+   "English"
+  ],
+  "PW": [
+   "English"
+  ],
+  "GU": [
+   "English"
+  ],
+  "MP": [
+   "English"
+  ],
+  "VI": [
+   "English"
+  ],
+  "TV": [
+   "English"
+  ],
+  "SB": [
+   "English"
+  ],
+  "FJ": [
+   "English"
+  ],
+  "TO": [
+   "English"
+  ],
+  "NF": [
+   "English"
+  ],
+  "HM": [
+   "English"
+  ],
+  "GS": [
+   "English"
+  ],
+  "FK": [
+   "English"
+  ],
+  "SH": [
+   "English"
+  ],
+  "IO": [
+   "English"
+  ],
+  "PN": [
+   "English"
+  ],
+  "NU": [
+   "English"
+  ],
+  "CK": [
+   "English"
+  ],
+  "BT": [
+   "English"
+  ],
+  "JE": [
+   "English"
+  ],
+  "GG": [
+   "English"
+  ],
+  "ES": [
+   "Spanish"
+  ],
+  "MX": [
+   "Spanish"
+  ],
+  "GT": [
+   "Spanish"
+  ],
+  "HN": [
+   "Spanish"
+  ],
+  "SV": [
+   "Spanish"
+  ],
+  "NI": [
+   "Spanish"
+  ],
+  "CR": [
+   "Spanish"
+  ],
+  "PA": [
+   "Spanish"
+  ],
+  "CU": [
+   "Spanish"
+  ],
+  "DO": [
+   "Spanish"
+  ],
+  "CO": [
+   "Spanish"
+  ],
+  "VE": [
+   "Spanish"
+  ],
+  "CL": [
+   "Spanish"
+  ],
+  "AR": [
+   "Spanish"
+  ],
+  "UY": [
+   "Spanish"
+  ],
+  "PY": [
+   "Spanish"
+  ],
+  "GQ": [
+   "Spanish"
+  ],
+  "PR": [
+   "Spanish"
+  ],
+  "FR": [
+   "French"
+  ],
+  "MC": [
+   "French"
+  ],
+  "PM": [
+   "French"
+  ],
+  "WF": [
+   "French"
+  ],
+  "MF": [
+   "French"
+  ],
+  "BL": [
+   "French"
+  ],
+  "NC": [
+   "French"
+  ],
+  "TF": [
+   "French"
+  ],
+  "SN": [
+   "French"
+  ],
+  "GN": [
+   "French"
+  ],
+  "CI": [
+   "French"
+  ],
+  "BJ": [
+   "French"
+  ],
+  "TG": [
+   "French"
+  ],
+  "GA": [
+   "French"
+  ],
+  "CF": [
+   "French"
+  ],
+  "BI": [
+   "French"
+  ],
+  "KM": [
+   "French"
+  ],
+  "MG": [
+   "French"
+  ],
+  "ML": [
+   "French"
+  ],
+  "CM": [
+   "French"
+  ],
+  "BR": [
+   "Portuguese"
+  ],
+  "AO": [
+   "Portuguese"
+  ],
+  "MZ": [
+   "Portuguese"
+  ],
+  "GW": [
+   "Portuguese"
+  ],
+  "CV": [
+   "Portuguese"
+  ],
+  "ST": [
+   "Portuguese"
+  ],
+  "TL": [
+   "Portuguese"
+  ],
+  "SA": [
+   "Arabic"
+  ],
+  "YE": [
+   "Arabic"
+  ],
+  "OM": [
+   "Arabic"
+  ],
+  "AE": [
+   "Arabic"
+  ],
+  "QA": [
+   "Arabic"
+  ],
+  "BH": [
+   "Arabic"
+  ],
+  "IQ": [
+   "Arabic"
+  ],
+  "SY": [
+   "Arabic"
+  ],
+  "JO": [
+   "Arabic"
+  ],
+  "LB": [
+   "Arabic"
+  ],
+  "PS": [
+   "Arabic"
+  ],
+  "LY": [
+   "Arabic"
+  ],
+  "TN": [
+   "Arabic"
+  ],
+  "DZ": [
+   "Arabic"
+  ],
+  "SD": [
+   "Arabic"
+  ],
+  "MR": [
+   "Arabic"
+  ],
+  "TD": [
+   "Arabic"
+  ],
+  "ER": [
+   "Arabic"
+  ],
+  "XB": [
+   "Arabic"
+  ],
+  "PT": [
+   "Portuguese (Portugal)"
+  ],
+  "KW": [
+   "Gulf Arabic"
+  ],
+  "EG": [
+   "Egyptian Arabic"
+  ],
+  "MA": [
+   "Moroccan Arabic"
+  ],
+  "IL": [
+   "Hebrew"
+  ],
+  "IR": [
+   "Persian"
+  ],
+  "AF": [
+   "Pashto",
+   "Persian"
+  ],
+  "PK": [
+   "Urdu"
+  ],
+  "IN": [
+   "Hindi"
+  ],
+  "NP": [
+   "Nepali"
+  ],
+  "BD": [
+   "Bengali"
+  ],
+  "LK": [
+   "Sinhala"
+  ],
+  "MV": [
+   "Dhivehi"
+  ],
+  "MM": [
+   "Burmese"
+  ],
+  "TH": [
+   "Thai"
+  ],
+  "LA": [
+   "Lao"
+  ],
+  "KH": [
+   "Khmer"
+  ],
+  "VN": [
+   "Vietnamese"
+  ],
+  "MY": [
+   "Malay"
+  ],
+  "BN": [
+   "Malay"
+  ],
+  "SG": [
+   "English",
+   "Malay",
+   "Mandarin (simplified)",
+   "Tamil"
+  ],
+  "ID": [
+   "Indonesian"
+  ],
+  "PH": [
+   "Tagalog"
+  ],
+  "CN": [
+   "Mandarin (simplified)"
+  ],
+  "TW": [
+   "Mandarin",
+   "Hokkien",
+   "Hakka"
+  ],
+  "HK": [
+   "Cantonese"
+  ],
+  "MO": [
+   "Cantonese"
+  ],
+  "JP": [
+   "Japanese"
+  ],
+  "KR": [
+   "Korean"
+  ],
+  "KP": [
+   "Korean"
+  ],
+  "MN": [
+   "Mongolian"
+  ],
+  "KZ": [
+   "Kazakh",
+   "Russian"
+  ],
+  "KG": [
+   "Kyrgyz",
+   "Russian",
+   "Dungan"
+  ],
+  "UZ": [
+   "Uzbek"
+  ],
+  "TJ": [
+   "Tajik"
+  ],
+  "TM": [
+   "Turkmen"
+  ],
+  "AZ": [
+   "Azerbaijani"
+  ],
+  "GE": [
+   "Georgian"
+  ],
+  "AM": [
+   "Armenian"
+  ],
+  "TR": [
+   "Turkish"
+  ],
+  "CY": [
+   "Greek"
+  ],
+  "GR": [
+   "Greek"
+  ],
+  "RU": [
+   "Russian"
+  ],
+  "UA": [
+   "Ukrainian"
+  ],
+  "BY": [
+   "Belarusian",
+   "Russian"
+  ],
+  "PL": [
+   "Polish"
+  ],
+  "CZ": [
+   "Czech"
+  ],
+  "SK": [
+   "Slovak"
+  ],
+  "HU": [
+   "Hungarian"
+  ],
+  "RO": [
+   "Romanian"
+  ],
+  "MD": [
+   "Romanian"
+  ],
+  "BG": [
+   "Bulgarian"
+  ],
+  "RS": [
+   "Serbian"
+  ],
+  "HR": [
+   "Croatian / Bosnian / Montenegrin"
+  ],
+  "BA": [
+   "Croatian / Bosnian / Montenegrin"
+  ],
+  "ME": [
+   "Croatian / Bosnian / Montenegrin"
+  ],
+  "SI": [
+   "Slovene"
+  ],
+  "MK": [
+   "Macedonian"
+  ],
+  "AL": [
+   "Albanian"
+  ],
+  "IT": [
+   "Italian"
+  ],
+  "SM": [
+   "Italian"
+  ],
+  "VA": [
+   "Italian",
+   "Latin"
+  ],
+  "MT": [
+   "Maltese",
+   "English"
+  ],
+  "DE": [
+   "German"
+  ],
+  "AT": [
+   "German"
+  ],
+  "LI": [
+   "German"
+  ],
+  "CH": [
+   "German"
+  ],
+  "LU": [
+   "Luxembourgish",
+   "French",
+   "German"
+  ],
+  "BE": [
+   "Dutch"
+  ],
+  "NL": [
+   "Dutch"
+  ],
+  "SR": [
+   "Dutch",
+   "Sranan Tongo"
+  ],
+  "AW": [
+   "Papiamentu",
+   "Dutch"
+  ],
+  "CW": [
+   "Papiamentu",
+   "Dutch"
+  ],
+  "SX": [
+   "Dutch",
+   "English"
+  ],
+  "DK": [
+   "Danish"
+  ],
+  "SE": [
+   "Swedish"
+  ],
+  "AX": [
+   "Swedish"
+  ],
+  "NO": [
+   "Norwegian Bokmål"
+  ],
+  "FI": [
+   "Finnish"
+  ],
+  "EE": [
+   "Estonian"
+  ],
+  "LV": [
+   "Latvian"
+  ],
+  "LT": [
+   "Lithuanian"
+  ],
+  "IS": [
+   "Icelandic"
+  ],
+  "FO": [
+   "Faroese"
+  ],
+  "GL": [
+   "Greenlandic"
+  ],
+  "IE": [
+   "English",
+   "Irish"
+  ],
+  "IM": [
+   "English",
+   "Manx"
+  ],
+  "AD": [
+   "Catalan"
+  ],
+  "HT": [
+   "Haitian Creole"
+  ],
+  "CA": [
+   "English"
+  ],
+  "NZ": [
+   "English",
+   "Māori"
+  ],
+  "PG": [
+   "Tok Pisin",
+   "English"
+  ],
+  "VU": [
+   "French",
+   "English"
+  ],
+  "WS": [
+   "Samoan"
+  ],
+  "PF": [
+   "Tahitian",
+   "French"
+  ],
+  "PE": [
+   "Spanish",
+   "Quechua"
+  ],
+  "BO": [
+   "Spanish",
+   "Quechua"
+  ],
+  "EC": [
+   "Spanish",
+   "Quechua"
+  ],
+  "ET": [
+   "Amharic"
+  ],
+  "SO": [
+   "Somali"
+  ],
+  "DJ": [
+   "French",
+   "Somali"
+  ],
+  "KE": [
+   "Swahili",
+   "English"
+  ],
+  "TZ": [
+   "Swahili"
+  ],
+  "UG": [
+   "English",
+   "Swahili"
+  ],
+  "RW": [
+   "Swahili",
+   "French",
+   "English"
+  ],
+  "CD": [
+   "French",
+   "Lingala"
+  ],
+  "CG": [
+   "French",
+   "Lingala"
+  ],
+  "NG": [
+   "English"
+  ],
+  "NE": [
+   "Hausa",
+   "French"
+  ],
+  "GH": [
+   "Akan",
+   "English"
+  ],
+  "BF": [
+   "French",
+   "Mooré"
+  ],
+  "ZA": [
+   "Zulu",
+   "Xhosa",
+   "Afrikaans",
+   "Sotho",
+   "Tswana",
+   "English"
+  ],
+  "NA": [
+   "English",
+   "Afrikaans"
+  ],
+  "BW": [
+   "Tswana",
+   "English"
+  ],
+  "LS": [
+   "Sotho",
+   "English"
+  ],
+  "SZ": [
+   "Swazi",
+   "English"
+  ],
+  "ZW": [
+   "English",
+   "Shona"
+  ],
+  "ZM": [
+   "English",
+   "Chichewa",
+   "Tumbuka"
+  ],
+  "MW": [
+   "Chichewa",
+   "English",
+   "Tumbuka"
+  ],
+  "MU": [
+   "English",
+   "French"
+  ],
+  "AS": [
+   "Samoan",
+   "English"
+  ],
+  "SC": [
+   "English",
+   "French"
+  ],
+  "AQ": []
+ },
+ "REG": [
+  [
+   "US",
+   18,
+   23,
+   -161,
+   -154,
+   [
+    "Hawaiian",
+    "English"
+   ]
+  ],
+  [
+   "US",
+   54,
+   72,
+   -172,
+   -129,
+   [
+    "English",
+    "Yup'ik",
+    "Alutiiq"
+   ]
+  ],
+  [
+   "US",
+   35,
+   37.2,
+   -111.5,
+   -108,
+   [
+    "Navajo",
+    "English"
+   ]
+  ],
+  [
+   "US",
+   34.5,
+   37,
+   -96,
+   -94.4,
+   [
+    "Cherokee",
+    "English"
+   ]
+  ],
+  [
+   "US",
+   29,
+   31.5,
+   -93.8,
+   -89,
+   [
+    "Louisiana Creole",
+    "English"
+   ]
+  ],
+  [
+   "US",
+   25,
+   36,
+   -118.5,
+   -97,
+   [
+    "English",
+    "Spanish"
+   ]
+  ],
+  [
+   "CA",
+   60,
+   84,
+   -125,
+   -60,
+   [
+    "Inuktitut",
+    "English"
+   ]
+  ],
+  [
+   "CA",
+   45,
+   63,
+   -79.5,
+   -57,
+   [
+    "French"
+   ]
+  ],
+  [
+   "CA",
+   44,
+   49,
+   -67,
+   -59.5,
+   [
+    "English",
+    "Mi'kmaq"
+   ]
+  ],
+  [
+   "CA",
+   49,
+   56,
+   -95,
+   -80,
+   [
+    "English",
+    "Ojibwe"
+   ]
+  ],
+  [
+   "CA",
+   45,
+   46.5,
+   -75,
+   -73,
+   [
+    "English",
+    "Mohawk"
+   ]
+  ],
+  [
+   "GB",
+   51.3,
+   53.45,
+   -5.4,
+   -2.65,
+   [
+    "Welsh",
+    "English"
+   ]
+  ],
+  [
+   "GB",
+   56.4,
+   59,
+   -7.8,
+   -4.8,
+   [
+    "Scottish Gaelic",
+    "English"
+   ]
+  ],
+  [
+   "GB",
+   54.6,
+   61,
+   -8,
+   0,
+   [
+    "Scots",
+    "English"
+   ]
+  ],
+  [
+   "GB",
+   49.9,
+   50.75,
+   -6,
+   -4.4,
+   [
+    "Cornish",
+    "English"
+   ]
+  ],
+  [
+   "IE",
+   51.5,
+   55.5,
+   -10.6,
+   -9.2,
+   [
+    "Irish"
+   ]
+  ],
+  [
+   "ES",
+   40.4,
+   42.9,
+   0.15,
+   3.4,
+   [
+    "Catalan"
+   ]
+  ],
+  [
+   "ES",
+   38.6,
+   40.5,
+   -1.3,
+   0.6,
+   [
+    "Catalan",
+    "Spanish"
+   ]
+  ],
+  [
+   "ES",
+   38.6,
+   40.2,
+   1.1,
+   4.4,
+   [
+    "Catalan"
+   ]
+  ],
+  [
+   "ES",
+   42.4,
+   43.5,
+   -3.5,
+   -1.5,
+   [
+    "Basque",
+    "Spanish"
+   ]
+  ],
+  [
+   "ES",
+   41.8,
+   43.8,
+   -9.4,
+   -6.9,
+   [
+    "Galician"
+   ]
+  ],
+  [
+   "ES",
+   42.9,
+   43.7,
+   -6.9,
+   -4.5,
+   [
+    "Asturian",
+    "Spanish"
+   ]
+  ],
+  [
+   "FR",
+   47.2,
+   48.95,
+   -5.2,
+   -1.7,
+   [
+    "Breton",
+    "French"
+   ]
+  ],
+  [
+   "FR",
+   41.3,
+   43.1,
+   8.5,
+   9.6,
+   [
+    "Corsican",
+    "French"
+   ]
+  ],
+  [
+   "FR",
+   42.3,
+   44.8,
+   -0.2,
+   6.9,
+   [
+    "Occitan",
+    "French"
+   ]
+  ],
+  [
+   "FR",
+   45,
+   46.4,
+   5.2,
+   7.1,
+   [
+    "Franco-Provençal",
+    "French"
+   ]
+  ],
+  [
+   "IT",
+   40,
+   41.5,
+   13.8,
+   15.8,
+   [
+    "Neapolitan",
+    "Italian"
+   ]
+  ],
+  [
+   "IT",
+   44.8,
+   46.7,
+   10.6,
+   13,
+   [
+    "Venetan",
+    "Italian"
+   ]
+  ],
+  [
+   "IT",
+   43.75,
+   44.7,
+   7.5,
+   10,
+   [
+    "Ligurian",
+    "Italian"
+   ]
+  ],
+  [
+   "CH",
+   45.8,
+   47.6,
+   5.9,
+   7.15,
+   [
+    "French"
+   ]
+  ],
+  [
+   "CH",
+   45.8,
+   46.5,
+   8.4,
+   9.3,
+   [
+    "Italian"
+   ]
+  ],
+  [
+   "CH",
+   46.4,
+   47.1,
+   9.2,
+   10.5,
+   [
+    "Romansh",
+    "German"
+   ]
+  ],
+  [
+   "CH",
+   46.3,
+   47.9,
+   7.15,
+   9.9,
+   [
+    "German",
+    "Alemannic German"
+   ]
+  ],
+  [
+   "DE",
+   47.2,
+   48.8,
+   7.4,
+   10.3,
+   [
+    "German",
+    "Alemannic German"
+   ]
+  ],
+  [
+   "DE",
+   52.6,
+   55.1,
+   6.5,
+   14.5,
+   [
+    "German",
+    "Low German"
+   ]
+  ],
+  [
+   "NL",
+   52.8,
+   53.5,
+   5.3,
+   6.4,
+   [
+    "West Frisian",
+    "Dutch"
+   ]
+  ],
+  [
+   "BE",
+   49.4,
+   50.76,
+   2.5,
+   6.5,
+   [
+    "French"
+   ]
+  ],
+  [
+   "NO",
+   68.3,
+   71.5,
+   18,
+   31.5,
+   [
+    "Northern Sami",
+    "Norwegian Bokmål"
+   ]
+  ],
+  [
+   "NO",
+   58,
+   63,
+   4.5,
+   8,
+   [
+    "Norwegian Nynorsk"
+   ]
+  ],
+  [
+   "SE",
+   66.2,
+   69.1,
+   17,
+   24.2,
+   [
+    "Northern Sami",
+    "Swedish"
+   ]
+  ],
+  [
+   "FI",
+   68.6,
+   70.1,
+   26,
+   29.5,
+   [
+    "Inari Sami",
+    "Skolt Sami",
+    "Finnish"
+   ]
+  ],
+  [
+   "FI",
+   59.8,
+   60.5,
+   21,
+   23,
+   [
+    "Finnish",
+    "Swedish"
+   ]
+  ],
+  [
+   "RU",
+   68,
+   77.8,
+   85,
+   115,
+   [
+    "Dolgan",
+    "Russian"
+   ]
+  ],
+  [
+   "RU",
+   56,
+   75,
+   105,
+   162,
+   [
+    "Yakut",
+    "Russian"
+   ]
+  ],
+  [
+   "RU",
+   61,
+   72,
+   160,
+   180,
+   [
+    "Chukchi",
+    "Russian"
+   ]
+  ],
+  [
+   "RU",
+   62,
+   72,
+   -180,
+   -169,
+   [
+    "Chukchi",
+    "Russian"
+   ]
+  ],
+  [
+   "RU",
+   51,
+   62,
+   155,
+   175,
+   [
+    "Koryak",
+    "Russian"
+   ]
+  ],
+  [
+   "RU",
+   50,
+   57,
+   98,
+   116,
+   [
+    "Buryat",
+    "Russian"
+   ]
+  ],
+  [
+   "RU",
+   59,
+   68,
+   46,
+   66,
+   [
+    "Komi-Zyrian",
+    "Russian"
+   ]
+  ],
+  [
+   "RU",
+   60.7,
+   66.7,
+   29.5,
+   37.5,
+   [
+    "Karelian",
+    "Russian"
+   ]
+  ],
+  [
+   "RU",
+   54,
+   56.5,
+   48,
+   53,
+   [
+    "Tatar",
+    "Russian"
+   ]
+  ],
+  [
+   "RU",
+   52,
+   56,
+   53,
+   60,
+   [
+    "Bashkir",
+    "Russian"
+   ]
+  ],
+  [
+   "RU",
+   54.6,
+   56.3,
+   46,
+   48,
+   [
+    "Chuvash",
+    "Russian"
+   ]
+  ],
+  [
+   "RU",
+   55.8,
+   57.3,
+   45.6,
+   50.2,
+   [
+    "Eastern Mari",
+    "Russian"
+   ]
+  ],
+  [
+   "RU",
+   56,
+   58.5,
+   51,
+   54.5,
+   [
+    "Udmurt",
+    "Russian"
+   ]
+  ],
+  [
+   "RU",
+   53.6,
+   55.2,
+   42.2,
+   46.7,
+   [
+    "Erzya",
+    "Moksha",
+    "Russian"
+   ]
+  ],
+  [
+   "RU",
+   42.5,
+   44,
+   44.8,
+   46.6,
+   [
+    "Chechen",
+    "Russian"
+   ]
+  ],
+  [
+   "RU",
+   41,
+   44.5,
+   46.6,
+   48.6,
+   [
+    "Kumyk",
+    "Lezgi",
+    "Tabasaran",
+    "Russian"
+   ]
+  ],
+  [
+   "RU",
+   43.2,
+   44,
+   41.5,
+   44,
+   [
+    "Karachay-Balkar",
+    "Russian"
+   ]
+  ],
+  [
+   "RU",
+   45,
+   48.2,
+   42,
+   47.5,
+   [
+    "Kalmyk",
+    "Russian"
+   ]
+  ],
+  [
+   "RU",
+   49.8,
+   52.6,
+   84.3,
+   90,
+   [
+    "Southern Altai",
+    "Russian"
+   ]
+  ],
+  [
+   "RU",
+   51,
+   55.5,
+   88,
+   92,
+   [
+    "Khakas",
+    "Russian"
+   ]
+  ],
+  [
+   "RU",
+   51.5,
+   55,
+   86,
+   89,
+   [
+    "Shor",
+    "Russian"
+   ]
+  ],
+  [
+   "IN",
+   8.2,
+   12.8,
+   74.8,
+   76.9,
+   [
+    "Malayalam"
+   ]
+  ],
+  [
+   "IN",
+   8,
+   13.6,
+   76.9,
+   80.4,
+   [
+    "Tamil"
+   ]
+  ],
+  [
+   "IN",
+   11.5,
+   18.5,
+   74,
+   78.4,
+   [
+    "Kannada"
+   ]
+  ],
+  [
+   "IN",
+   12.6,
+   19.9,
+   76.8,
+   84.8,
+   [
+    "Telugu"
+   ]
+  ],
+  [
+   "IN",
+   17.8,
+   22.6,
+   81.4,
+   87.5,
+   [
+    "Odia"
+   ]
+  ],
+  [
+   "IN",
+   15.6,
+   22,
+   72.6,
+   80.9,
+   [
+    "Marathi"
+   ]
+  ],
+  [
+   "IN",
+   20.1,
+   24.7,
+   68,
+   74.5,
+   [
+    "Gujarati"
+   ]
+  ],
+  [
+   "IN",
+   29.5,
+   32.5,
+   73.8,
+   77,
+   [
+    "Punjabi (Gurmukhi)"
+   ]
+  ],
+  [
+   "IN",
+   21.5,
+   27.2,
+   85.8,
+   89.9,
+   [
+    "Bengali"
+   ]
+  ],
+  [
+   "IN",
+   24,
+   28,
+   89.7,
+   96,
+   [
+    "Assamese"
+   ]
+  ],
+  [
+   "IN",
+   24,
+   28.5,
+   77,
+   84,
+   [
+    "Hindi",
+    "Urdu"
+   ]
+  ],
+  [
+   "PK",
+   28,
+   33,
+   70,
+   75.5,
+   [
+    "Punjabi (Shahmukhi)",
+    "Urdu"
+   ]
+  ],
+  [
+   "PK",
+   31.5,
+   36.5,
+   69,
+   72.5,
+   [
+    "Pashto",
+    "Urdu"
+   ]
+  ],
+  [
+   "BD",
+   20.5,
+   23,
+   91.4,
+   92.8,
+   [
+    "Chittagonian",
+    "Bengali"
+   ]
+  ],
+  [
+   "LK",
+   8.6,
+   10,
+   79.6,
+   81.3,
+   [
+    "Tamil"
+   ]
+  ],
+  [
+   "CN",
+   20,
+   25.5,
+   109.5,
+   117.3,
+   [
+    "Cantonese"
+   ]
+  ],
+  [
+   "CN",
+   23.5,
+   28.3,
+   115.8,
+   120.7,
+   [
+    "Hokkien",
+    "Mandarin (simplified)"
+   ]
+  ],
+  [
+   "CN",
+   27,
+   32.2,
+   118,
+   122.5,
+   [
+    "Wu",
+    "Mandarin (simplified)"
+   ]
+  ],
+  [
+   "CN",
+   23.5,
+   26.5,
+   113.5,
+   116.6,
+   [
+    "Hakka",
+    "Cantonese"
+   ]
+  ],
+  [
+   "IQ",
+   35,
+   37.4,
+   43,
+   46.3,
+   [
+    "Central Kurdish",
+    "Arabic"
+   ]
+  ],
+  [
+   "TR",
+   36.5,
+   39.5,
+   38.5,
+   44.8,
+   [
+    "Northern Kurdish",
+    "Turkish"
+   ]
+  ],
+  [
+   "IR",
+   36.5,
+   39.8,
+   44,
+   48.5,
+   [
+    "South Azerbaijani",
+    "Persian"
+   ]
+  ],
+  [
+   "DZ",
+   36,
+   37,
+   3.5,
+   5.5,
+   [
+    "Kabyle",
+    "Arabic"
+   ]
+  ],
+  [
+   "NG",
+   10,
+   14,
+   3,
+   15,
+   [
+    "Hausa"
+   ]
+  ],
+  [
+   "NG",
+   6,
+   9,
+   2.6,
+   5.6,
+   [
+    "Yoruba"
+   ]
+  ],
+  [
+   "NG",
+   4.3,
+   7,
+   6.2,
+   8.4,
+   [
+    "Igbo"
+   ]
+  ],
+  [
+   "KE",
+   -1.6,
+   0.5,
+   33.9,
+   35.2,
+   [
+    "Luo",
+    "Swahili"
+   ]
+  ],
+  [
+   "CD",
+   -12,
+   5,
+   26,
+   31.5,
+   [
+    "Swahili",
+    "French"
+   ]
+  ],
+  [
+   "GH",
+   5.5,
+   6.3,
+   -0.4,
+   0.7,
+   [
+    "Adangme",
+    "Akan"
+   ]
+  ],
+  [
+   "PH",
+   9.5,
+   11.7,
+   121.8,
+   123.2,
+   [
+    "Hiligaynon"
+   ]
+  ],
+  [
+   "PH",
+   5,
+   11.5,
+   123.2,
+   127,
+   [
+    "Cebuano"
+   ]
+  ],
+  [
+   "PH",
+   12.5,
+   14.2,
+   122.8,
+   124.3,
+   [
+    "Central Bikol"
+   ]
+  ],
+  [
+   "PH",
+   15.7,
+   16.25,
+   119.8,
+   120.8,
+   [
+    "Pangasinan"
+   ]
+  ],
+  [
+   "PH",
+   14.8,
+   15.4,
+   120.4,
+   120.95,
+   [
+    "Kapampangan"
+   ]
+  ],
+  [
+   "PH",
+   16.2,
+   17.2,
+   120.45,
+   121,
+   [
+    "Ibaloi",
+    "Kankanaey"
+   ]
+  ],
+  [
+   "ID",
+   -8.8,
+   -5.8,
+   105,
+   108.5,
+   [
+    "Sundanese"
+   ]
+  ],
+  [
+   "ID",
+   -8.9,
+   -6,
+   108.5,
+   114.6,
+   [
+    "Javanese"
+   ]
+  ],
+  [
+   "ID",
+   1,
+   3.6,
+   97.5,
+   99.3,
+   [
+    "Toba Batak",
+    "Indonesian"
+   ]
+  ],
+  [
+   "ID",
+   2.8,
+   3.6,
+   97.8,
+   98.6,
+   [
+    "Karo Batak"
+   ]
+  ],
+  [
+   "GT",
+   13,
+   18,
+   -92.5,
+   -88,
+   [
+    "Spanish"
+   ]
+  ],
+  [
+   "SV",
+   13.3,
+   14.2,
+   -90.2,
+   -89.4,
+   [
+    "Pipil",
+    "Spanish"
+   ]
+  ]
+ ]
+}

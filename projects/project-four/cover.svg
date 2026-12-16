@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="72%">
+      <stop offset="0" stop-color="#2a0b25"/>
+      <stop offset="1" stop-color="#040309"/>
+    </radialGradient>
+    <radialGradient id="globe" cx="38%" cy="32%" r="72%">
+      <stop offset="0" stop-color="#ff9ad0"/>
+      <stop offset="0.45" stop-color="#a855f7"/>
+      <stop offset="1" stop-color="#2b0b45"/>
+    </radialGradient>
+    <radialGradient id="halo">
+      <stop offset="0" stop-color="#ff79b8" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#ff79b8" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="sphere"><circle cx="320" cy="168" r="112"/></clipPath>
+  </defs>
+
+  <rect width="640" height="360" fill="url(#bg)"/>
+  <ellipse cx="320" cy="168" rx="215" ry="170" fill="url(#halo)"/>
+  <circle cx="320" cy="168" r="112" fill="url(#globe)"/>
+  <g clip-path="url(#sphere)" fill="none" stroke="#ffd6ea" stroke-opacity=".22">
+    <ellipse cx="320" cy="168" rx="112" ry="38"/>
+    <ellipse cx="320" cy="168" rx="112" ry="80"/>
+    <ellipse cx="320" cy="168" rx="38" ry="112"/>
+    <ellipse cx="320" cy="168" rx="80" ry="112"/>
+    <path d="M208 168 H432"/>
+  </g>
+  <g clip-path="url(#sphere)" font-family="system-ui, sans-serif" font-size="12" fill="#fff3fa" opacity=".92">
+    <text x="252" y="112">أحبك</text>
+    <text x="336" y="128">আমি তোমাকে ভালোবাসি</text>
+    <text x="244" y="164">Je t'aime</text>
+    <text x="330" y="180">Ich liebe dich</text>
+    <text x="266" y="214">स्नेह</text>
+    <text x="326" y="232">我愛你</text>
+    <text x="240" y="248">Te amo</text>
+  </g>
+  <circle cx="320" cy="168" r="112" fill="none" stroke="#ffb3d9" stroke-opacity=".55" stroke-width="1.5"/>
+
+  <text x="320" y="318" text-anchor="middle" fill="#ffe6f2" font-family="system-ui, sans-serif" font-size="17" font-weight="700" letter-spacing="2">LOVE IN 189 LANGUAGES</text>
+  <text x="320" y="340" text-anchor="middle" fill="#c9a7d8" font-family="system-ui, sans-serif" font-size="11" letter-spacing="1.5">This is for you, my love.</text>
+</svg>
