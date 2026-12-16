@@ -338,7 +338,6 @@ addEventListener('pointercancel', () => { view.dragging = false; });
 addEventListener('wheel', e => { view.zoom = Math.max(0.3, Math.min(5, view.zoom * (e.deltaY < 0 ? 1.12 : 0.89))); e.preventDefault(); }, { passive: false });
 let paused = false, t = 0, last = performance.now();
 addEventListener('keydown', e => { if (e.key === ' ') { paused = !paused; e.preventDefault(); } if (e.key === 'r' || e.key === 'R') { t = 0; last = performance.now(); } });
-document.getElementById('grow-replay').onclick = function () { t = 0; last = performance.now(); };
 
 function frameLoop(now) {
   const dt = Math.min(0.05, (now - last) / 1000); last = now; if (!paused) t += dt;
@@ -390,7 +389,6 @@ requestAnimationFrame(frameLoop);
   <div style="display:flex;justify-content:space-between;gap:8px"><span style="font-weight:700;letter-spacing:.08em">GROWTH STORY</span><span id="grow-stage">SEED</span></div>
   <div style="height:5px;margin-top:8px;border-radius:99px;background:rgba(255,255,255,.16);overflow:hidden"><div id="grow-bar" style="height:100%;width:0%;background:linear-gradient(90deg,#ffd166,#ff6b9d)"></div></div>
   <div id="grow-desc" style="margin-top:7px;opacity:.85">One small beginning.</div>
-  <button id="grow-replay" type="button" style="pointer-events:auto;margin-top:8px;padding:6px 11px;border-radius:999px;border:1px solid rgba(255,255,255,.22);background:rgba(255,121,184,.22);color:#fff;font:11px system-ui,sans-serif;cursor:pointer">↻ Replay growth</button>
 </div>
 
 <div class="pg-hint" style="position:fixed;left:14px;bottom:14px;z-index:9;max-width:330px;padding:10px 12px;border-radius:12px;background:rgba(8,8,12,.7);color:#f7eefc;font:12px/1.5 system-ui,sans-serif;pointer-events:none">

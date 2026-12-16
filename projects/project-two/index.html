@@ -20,7 +20,6 @@
   #hint { position: fixed; bottom: 16px; width: 100%; text-align: center; color: #5d6070; font: 12px ui-monospace, Consolas, monospace; pointer-events: none; }
   #replay-bar{position:fixed;left:50%;transform:translateX(-50%);bottom:40px;width:min(320px,60vw);height:4px;border-radius:9px;background:rgba(255,255,255,.14);overflow:hidden;z-index:8}
   #replay-fill{display:block;height:100%;width:0;background:linear-gradient(90deg,#8bff9e,#ff8fc0);transition:width .1s linear}
-  #replay-btn{position:fixed;right:16px;bottom:14px;z-index:9;padding:8px 13px;border-radius:999px;border:1px solid rgba(255,255,255,.22);background:rgba(8,8,12,.76);color:#fff;font:12px system-ui,sans-serif;cursor:pointer}
 </style>
 <script type="importmap">
 { "imports": {
@@ -48,7 +47,6 @@
   <div id="stages"><i>Skeleton</i><i>Wood</i><i>Blossoms</i><i>Petals</i></div></div>
 <div id="hint">drag to rotate · scroll to zoom · R replay · Space pause · auto-replay every 18s</div>
 <div id="replay-bar"><span id="replay-fill"></span></div>
-<button id="replay-btn" type="button" title="Replay the growth again">↻ Replay</button>
 <script type="module">
 import * as THREE from 'three';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
@@ -284,7 +282,6 @@ addEventListener('keydown', e => {
   if (e.code === 'Space') { paused = !paused; e.preventDefault(); }
   if (e.key === 'r' || e.key === 'R') { t = 0; manual = false; }
 });
-document.getElementById('replay-btn').onclick = function () { t = 0; manual = false; };
 function frame(now) {
   const dt = Math.min(.05, (now - last) / 1000); last = now;
   if (!paused) { t += dt; if (t > LOOP) { t = 0; manual = false; } }
