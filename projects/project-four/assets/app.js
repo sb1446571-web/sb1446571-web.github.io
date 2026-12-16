@@ -114,4 +114,5 @@ function fit(){VW=innerWidth;VH=innerHeight;renderer.setSize(VW,VH);cam.aspect=V
 fit();addEventListener('resize',fit);
 function frame(now){var t=(now-t0)/1000;draw(free?Math.max(t,DUR+5):t);requestAnimationFrame(frame);}
 requestAnimationFrame(frame);
+document.addEventListener('keydown',function(e){if(e.key==='0'){free=false;t0=performance.now();}});
 })();
