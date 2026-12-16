@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-16T13:04:43.735Z",
+  "generatedAt": "2026-12-16T13:14:54.023Z",
   "projects": [
     {
       "name": "project-one",
       "hasIndex": true,
-      "fileCount": 3,
+      "fileCount": 15,
       "htmlCount": 1,
       "cover": "cover.jpg"
     },
