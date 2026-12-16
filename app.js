@@ -10,7 +10,7 @@ async function init(){
     $('empty').style.display = filtered.length ? 'none' : 'block';
     $('list').innerHTML = filtered.map(p => {
       const href = `./projects/${encodeURIComponent(p.name)}/${p.hasIndex ? 'index.html' : ''}`;
-      return `<a class="card" href="${href}"><div class="cover">✦</div><div class="meta"><h2>${esc(p.name)}</h2><p>${p.fileCount} টি ফাইল · ${p.htmlCount} টি HTML</p><div class="tags"><span class="tag">${p.hasIndex?'index.html':'folder'}</span><span class="tag">GitHub Pages</span></div></div></a>`;
+      return `<a class="card" href="${href}"><div class="cover">✦</div><div class="meta"><h2>${esc(p.name)}</h2><p>${p.fileCount} টি ফাইল · ${p.htmlCount} টি HTML</p><div class="tags"><span class="tag">${p.hasIndex?'index.html':'folder'}</span><span class="tag">GitHub Pages</span><span class="tag">zip/javascript file সহ</span></div></div></a>`;
     }).join('');
   }
   $('search').addEventListener('input', e => render(e.target.value));
