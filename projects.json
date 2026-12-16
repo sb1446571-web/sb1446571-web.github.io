@@ -1,23 +1,26 @@
 {
-  "generatedAt": "2026-12-16T12:46:50.144Z",
+  "generatedAt": "2026-12-16T12:51:03.220Z",
   "projects": [
     {
       "name": "project-one",
       "hasIndex": true,
-      "fileCount": 2,
-      "htmlCount": 1
+      "fileCount": 3,
+      "htmlCount": 1,
+      "cover": "cover.jpg"
     },
     {
       "name": "project-three",
       "hasIndex": true,
-      "fileCount": 1,
-      "htmlCount": 1
+      "fileCount": 2,
+      "htmlCount": 1,
+      "cover": "cover.svg"
     },
     {
       "name": "project-two",
       "hasIndex": true,
-      "fileCount": 1,
-      "htmlCount": 1
+      "fileCount": 2,
+      "htmlCount": 1,
+      "cover": "cover.jpg"
     }
   ]
 }
