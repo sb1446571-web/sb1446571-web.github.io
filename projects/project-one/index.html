@@ -12,25 +12,39 @@
     #fallback-msg .reason{font-size:13px;opacity:.85;margin-top:8px;max-width:720px;word-break:break-word}
   </style>
     <script type="module">
-      const showFallback = (msg) => {
+      let firstError = '';
+      const showFallback = (msg, force) => {
         const root = document.getElementById('root');
         const el = document.getElementById('fallback-msg');
-        if (el) { el.classList.add('show'); const r = el.querySelector('.reason'); if (r && msg) r.textContent = msg; }
+        if (el) {
+          const r = el.querySelector('.reason');
+          if (r && msg && (force || !firstError)) r.textContent = msg;
+          el.classList.add('show');
+        }
         if (root && !root.querySelector('canvas')) { root.style.minHeight = '100vh'; }
         console.error('Project One failed to start:', msg);
       };
-      window.addEventListener('error', (e) => { if (!document.querySelector('#root canvas')) showFallback(e && e.message ? e.message : 'Animation failed to load.'); });
-      window.addEventListener('unhandledrejection', (e) => { if (!document.querySelector('#root canvas')) showFallback(e && e.reason ? (e.reason.message || String(e.reason)) : 'Animation failed to load.'); });
+      const capture = (msg) => { if (!firstError && msg) firstError = String(msg); return firstError; };
+      window.addEventListener('error', (e) => {
+        const msg = capture(e && (e.message || (e.error && e.error.message)) || 'Script error');
+        if (!document.querySelector('#root canvas')) showFallback(msg);
+      });
+      window.addEventListener('unhandledrejection', (e) => {
+        const reason = e && e.reason;
+        const msg = capture((reason && (reason.message || String(reason))) || 'Unhandled rejection');
+        if (!document.querySelector('#root canvas')) showFallback(msg);
+      });
       try {
         await import('./assets/index-Cpoydu35.js');
       } catch (e) {
-        showFallback(e && e.message ? e.message : String(e));
+        const msg = capture((e && (e.message || String(e))) || 'Module import failed');
+        showFallback(msg, true);
       }
       setTimeout(() => {
         if (!document.querySelector('#root canvas')) {
-          showFallback('The animation could not start. WebGL may be unavailable or a required asset failed to load.');
+          showFallback(firstError || 'The animation could not start. WebGL may be unavailable, or a required asset failed to load. Open the browser console for details.', !firstError);
         }
-      }, 6000);
+      }, 8000);
     </script>
     <link rel="stylesheet" crossorigin href="./assets/index-GkhyhxZS.css">
     <style>
