@@ -34,7 +34,10 @@
         const msg = capture((reason && (reason.message || String(reason))) || 'Unhandled rejection');
         if (!document.querySelector('#root canvas')) showFallback(msg);
       });
-      try {
+      const hasWebGL = (() => { try { const c=document.createElement('canvas'); return !!(c.getContext('webgl')||c.getContext('experimental-webgl')||c.getContext('webgl2')); } catch(e){ return false; } })();
+      if (!hasWebGL) {
+        showFallback('WebGL is not available in this browser. Open this page in Chrome/Edge/Firefox/Safari with hardware acceleration enabled.', true);
+      } else try {
         await import('./assets/index-Cpoydu35.js');
       } catch (e) {
         const msg = capture((e && (e.message || String(e))) || 'Module import failed');
@@ -64,7 +67,14 @@
 </head>
   <body>
     <div id="root"></div>
-    <div id="fallback-msg" aria-live="polite"><div><b>Language of Love</b><div>This animation needs WebGL to run.</div><div class="reason">Try a modern browser with hardware acceleration enabled.</div></div></div>
+    <div id="fallback-msg" aria-live="polite" style="background:#000">
+      <img src="./cover.jpg" alt="Language of Love preview" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.45;filter:saturate(.9) blur(1px)">
+      <div style="position:relative;z-index:2;max-width:680px;padding:24px">
+        <b>Language of Love</b>
+        <div>This 3D animation needs WebGL (hardware acceleration).</div>
+        <div class="reason" style="margin-top:10px">If you are viewing this in a headless/preview browser, open the link in Chrome, Edge, Firefox, or Safari with hardware acceleration enabled.</div>
+      </div>
+    </div>
     <div id="viewer-help" class="pg-hint">
       <div style="font-weight:700;letter-spacing:.08em;margin-bottom:6px;font-size:11px;color:#ffd9e8">CONTROLS</div>
       <div>Drag to orbit · Scroll / pinch to zoom · Right-drag to pan</div>
