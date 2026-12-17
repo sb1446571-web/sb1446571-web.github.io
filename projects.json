@@ -1,6 +1,13 @@
 {
-  "generatedAt": "2026-12-16T15:34:09.124Z",
+  "generatedAt": "2026-12-17T00:00:00.000Z",
   "projects": [
+    {
+      "name": "project-five",
+      "hasIndex": true,
+      "fileCount": 2,
+      "htmlCount": 1,
+      "cover": "cover.svg"
+    },
     {
       "name": "project-four",
       "hasIndex": true,

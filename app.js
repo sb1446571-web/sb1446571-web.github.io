@@ -6,7 +6,8 @@ const META = {
   'project-one':   { n: 1, title: 'Language of Love' },
   'project-two':   { n: 2, title: 'Code Sakura' },
   'project-three': { n: 3, title: 'Lily' },
-  'project-four':  { n: 4, title: 'Love in 189 Languages' }
+  'project-four':  { n: 4, title: 'Love in 189 Languages' },
+  'project-five':  { n: 5, title: 'Rose Bloom' }
 };
 
 async function init(){
