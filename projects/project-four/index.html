@@ -154,18 +154,27 @@ body{animation:pageIn .6s ease both}body.leaving{opacity:0;transition:opacity .3
 })();
 </script>
 <script>
-window.addEventListener('error', function(e){
-  var c=document.getElementById('gl'); if(c && c.style.display==='none') return;
-  var el=document.getElementById('fallback-msg'); var r=document.getElementById('fallback-reason');
-  if(!document.querySelector('#gl')||!el) return;
-  // only show if canvas looks uninitialized (no visible draw) - keep it simple
-  if(r && e && e.message) r.textContent=e.message;
-});
-window.addEventListener('unhandledrejection', function(e){
-  var r=document.getElementById('fallback-reason');
-  if(r && e && e.reason) r.textContent=(e.reason.message||String(e.reason));
-  console.error('Project Four unhandled rejection:', e.reason);
-});
+(function(){
+  function show(msg){
+    var el=document.getElementById('fallback-msg');
+    var r=document.getElementById('fallback-reason');
+    var c=document.getElementById('gl');
+    if(r && msg) r.textContent=msg;
+    if(el) el.style.display='grid';
+    if(c) c.style.display='none';
+  }
+  window.__showProjectFallback = show;
+  var hasWebGL = (function(){ try { var c=document.createElement('canvas'); return !!(c.getContext('webgl')||c.getContext('experimental-webgl')||c.getContext('webgl2')); } catch(e){ return false; } })();
+  if(!hasWebGL){ show('WebGL is not available in this browser. Open this page in Chrome/Edge/Firefox/Safari with hardware acceleration enabled.'); return; }
+  window.addEventListener('error', function(e){
+    var msg = e && (e.message || (e.error && e.error.message)) || 'Script error';
+    show(msg);
+  });
+  window.addEventListener('unhandledrejection', function(e){
+    var reason = e && e.reason;
+    show((reason && (reason.message || String(reason))) || 'Animation failed to start.');
+  });
+})();
 </script>
 <script src="./assets/app.js"></script>
 </body>
