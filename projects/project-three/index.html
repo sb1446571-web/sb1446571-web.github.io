@@ -26,11 +26,25 @@
 </head>
 <body>
 <canvas id="gl"></canvas>
+<div id="fallback-msg" style="display:none;position:fixed;inset:0;z-index:5;place-items:center;padding:24px;text-align:center;color:#ffd9e8;font:16px/1.6 system-ui,sans-serif;background:radial-gradient(circle at 50% 40%,#1a0d18,#000 70%)"><div><b style="display:block;font-size:22px;margin-bottom:8px;color:#ffb7d5">Lily</b><div id="fallback-reason">This animation needs WebGL to run.</div><div style="margin-top:10px;font-size:13px;opacity:.8">Try a modern browser with hardware acceleration enabled.</div></div></div>
 <script>
+(() => {
+const showFallback = (err) => {
+  console.error('Lily failed to start:', err);
+  const el = document.getElementById('fallback-msg');
+  const reason = document.getElementById('fallback-reason');
+  if (reason && err) reason.textContent = (err && err.message) ? err.message : String(err);
+  if (el) el.style.display = 'grid';
+  const c = document.getElementById('gl');
+  if (c) c.style.display = 'none';
+};
+try {
+if (!window.WebGLRenderingContext) { showFallback(new Error('WebGL is not supported by this browser.')); return; }
 
 const TAU = Math.PI * 2;
 const cv = document.getElementById('gl');
-const gl = cv.getContext('webgl', { antialias: true, alpha: false, powerPreference: 'high-performance' });
+const gl = cv.getContext('webgl', { antialias: true, alpha: false, powerPreference: 'high-performance' }) || cv.getContext('experimental-webgl');
+if (!gl) { showFallback(new Error('WebGL could not be initialized. Try enabling hardware acceleration.')); return; }
 const DENSITY = 0.8;   // high detail; adaptive resolution below keeps it smooth
 let maxDPR = innerWidth < 700 ? 1.5 : 2;
 
@@ -384,6 +398,8 @@ function frameLoop(now) {
   requestAnimationFrame(frameLoop);
 }
 requestAnimationFrame(frameLoop);
+} catch (e) { showFallback(e); }
+})();
 </script>
 
 <div class="pg-hint" id="grow-panel" style="position:fixed;right:14px;bottom:14px;z-index:9;width:min(250px,calc(100vw - 28px));padding:12px 14px;border-radius:12px;background:rgba(8,8,12,.76);color:#f7eefc;font:12px/1.55 system-ui,sans-serif;backdrop-filter:blur(8px);pointer-events:none">

@@ -1,4 +1,18 @@
 
+(function(){
+function showFallback(err){
+  try{
+    console.error('Project Four failed to start:', err);
+    var el=document.getElementById('fallback-msg');
+    var reason=document.getElementById('fallback-reason');
+    if(reason && err) reason.textContent=(err && err.message)?err.message:String(err);
+    if(el) el.style.display='grid';
+    var c=document.getElementById('gl'); if(c) c.style.display='none';
+  }catch(_){}
+}
+try{
+if(typeof THREE==='undefined'){ showFallback(new Error('Three.js failed to load.')); return; }
+
 // ep57 "I love you" globe. Every phrase: Wiktionary (research/LANGUAGES.md). Countries: Natural Earth 1:10m, India point of view.
 // Everything on screen is a pure function of t (draw(t)); counters show the real number of words placed.
 (async function(){
@@ -114,4 +128,7 @@ fit();addEventListener('resize',fit);
 function frame(now){var t=(now-t0)/1000;draw(free?Math.max(t,DUR+5):t);requestAnimationFrame(frame);}
 requestAnimationFrame(frame);
 document.addEventListener('keydown',function(e){if(e.key==='0'){free=false;t0=performance.now();}});
+})();
+
+}catch(e){ showFallback(e); }
 })();

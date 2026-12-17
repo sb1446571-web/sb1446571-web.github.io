@@ -6,8 +6,32 @@
     <title>The language of love</title>
   <style>
     #viewer-help{position:fixed;left:14px;bottom:14px;z-index:9;max-width:330px;padding:10px 12px;border-radius:12px;background:rgba(8,8,12,.72);color:#f7eefc;font:12px/1.5 system-ui,sans-serif;backdrop-filter:blur(8px);pointer-events:none}
+    #fallback-msg{display:none;position:fixed;inset:0;z-index:4;place-items:center;padding:24px;text-align:center;color:#ffd9e8;font:16px/1.6 system-ui,sans-serif;background:radial-gradient(circle at 50% 40%,#1a0d18,#000 70%)}
+    #fallback-msg.show{display:grid}
+    #fallback-msg b{display:block;font-size:22px;margin-bottom:8px;color:#ffb7d5}
+    #fallback-msg .reason{font-size:13px;opacity:.85;margin-top:8px;max-width:720px;word-break:break-word}
   </style>
-    <script type="module" crossorigin src="./assets/index-Cpoydu35.js"></script>
+    <script type="module">
+      const showFallback = (msg) => {
+        const root = document.getElementById('root');
+        const el = document.getElementById('fallback-msg');
+        if (el) { el.classList.add('show'); const r = el.querySelector('.reason'); if (r && msg) r.textContent = msg; }
+        if (root && !root.querySelector('canvas')) { root.style.minHeight = '100vh'; }
+        console.error('Project One failed to start:', msg);
+      };
+      window.addEventListener('error', (e) => { if (!document.querySelector('#root canvas')) showFallback(e && e.message ? e.message : 'Animation failed to load.'); });
+      window.addEventListener('unhandledrejection', (e) => { if (!document.querySelector('#root canvas')) showFallback(e && e.reason ? (e.reason.message || String(e.reason)) : 'Animation failed to load.'); });
+      try {
+        await import('./assets/index-Cpoydu35.js');
+      } catch (e) {
+        showFallback(e && e.message ? e.message : String(e));
+      }
+      setTimeout(() => {
+        if (!document.querySelector('#root canvas')) {
+          showFallback('The animation could not start. WebGL may be unavailable or a required asset failed to load.');
+        }
+      }, 6000);
+    </script>
     <link rel="stylesheet" crossorigin href="./assets/index-GkhyhxZS.css">
     <style>
     @keyframes dedicationIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
@@ -26,6 +50,7 @@
 </head>
   <body>
     <div id="root"></div>
+    <div id="fallback-msg" aria-live="polite"><div><b>Language of Love</b><div>This animation needs WebGL to run.</div><div class="reason">Try a modern browser with hardware acceleration enabled.</div></div></div>
     <div id="viewer-help" class="pg-hint">
       <div style="font-weight:700;letter-spacing:.08em;margin-bottom:6px;font-size:11px;color:#ffd9e8">CONTROLS</div>
       <div>Drag to orbit · Scroll / pinch to zoom · Right-drag to pan</div>
